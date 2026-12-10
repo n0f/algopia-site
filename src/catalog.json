@@ -1,0 +1,19 @@
+{
+  "channel": "https://www.youtube.com/channel/UCttoPmHc2woNbGqR3KaCu4A",
+  "featured": {
+    "title": "Sorting in Pieces",
+    "cover": "assets/sorting-in-pieces.webp",
+    "headingArtwork": "assets/series-title-baskerville.png",
+    "href": "https://www.youtube.com/watch?v=MJT2momApaE",
+    "ja": {
+      "alt": "さまざまな色の宝石が、暗い背景の中で斜めの列を作っていく",
+      "caption": "本編「Sorting in Pieces」のカバーアート",
+      "description": "24種類のソートを、宝石を並べ替える動きと音で描いたシリーズ。同じ順番にたどり着くまで、宝石の動き方はアルゴリズムごとに違います。"
+    },
+    "en": {
+      "alt": "Faceted gems gather into a rising row against a dark backdrop",
+      "caption": "Cover art for the full Sorting in Pieces film",
+      "description": "Twenty-four sorting algorithms turn a row of gemstones into an instrument. Every method reaches the same order, but none takes the same path."
+    }
+  }
+}

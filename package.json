@@ -1,0 +1,36 @@
+{
+  "name": "algopia-site",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.4",
+  "engines": {
+    "node": ">=24 <27"
+  },
+  "scripts": {
+    "dev": "vp dev",
+    "preview": "vp preview",
+    "lint": "vp lint src scripts vite.config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test scripts/*.test.mjs",
+    "build": "pnpm typecheck && vp build && vp build --ssr src/prerender.tsx --outDir .ssg && node scripts/prerender.mjs && pnpm test",
+    "test:browser": "node scripts/browser.mjs"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "5.108.7",
+    "@tanstack/react-router": "1.171.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
+    "vite-plus": "1.10.0"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "/privacy.html": {
+    "heading": "プライバシーポリシー",
+    "date": "最終更新：2026年12月10日",
+    "sections": [
+      {
+        "heading": "対象",
+        "paragraphs": [
+          [
+            "動画公開ツール「Algopia Publishing CLI」は、Algopiaの運営者が自身のYouTubeチャンネルを管理するために使う内部ツールです。YouTube API Servicesを利用します。Googleによるデータの取り扱いは、",
+            {
+              "text": "Google プライバシーポリシー",
+              "href": "https://policies.google.com/privacy"
+            },
+            "をご覧ください。"
+          ]
+        ]
+      },
+      {
+        "heading": "扱う情報と目的",
+        "paragraphs": [
+          [
+            "運営者がGoogle OAuthで許可すると、投稿先のチャンネルID、動画や字幕のID、タイトルなどの公開設定、公開予定時刻や処理状況を取得・更新します。目的は、承認した動画・字幕の投稿、予約公開、反映確認と重複の防止です。この投稿機能は視聴者のプロフィール、コメント、視聴データを取得しません。"
+          ]
+        ]
+      },
+      {
+        "heading": "保存と共有",
+        "paragraphs": [
+          [
+            "OAuth認証情報は運営環境に置き、審査資料や公開ページには含めません。投稿する動画とメタデータはYouTubeに送信され、公開状況を確認するための記録は運営環境や運営者のアーカイブに保存される場合があります。"
+          ]
+        ]
+      },
+      {
+        "heading": "アクセスの取り消しと削除",
+        "paragraphs": [
+          [
+            "Google OAuthの許可は、",
+            {
+              "text": "Google アカウントの第三者との接続",
+              "href": "https://myaccount.google.com/permissions"
+            },
+            "から取り消せます。投稿ツール側の保存データを削除しても、YouTube上の公開動画や字幕は削除されません。YouTube側の変更や削除にはYouTube Studioを使用します。"
+          ]
+        ]
+      },
+      {
+        "heading": "問い合わせ",
+        "paragraphs": [
+          [
+            "このポリシーへのご質問や、投稿ツール側に保存したデータの削除依頼は、",
+            {
+              "text": "info@node-link.com",
+              "href": "mailto:info@node-link.com"
+            },
+            " にお寄せください。"
+          ]
+        ]
+      }
+    ]
+  },
+  "/privacy-en.html": {
+    "heading": "Privacy Policy",
+    "date": "Last updated: December 10, 2026",
+    "sections": [
+      {
+        "heading": "Scope",
+        "paragraphs": [
+          [
+            "The Algopia Publishing CLI is an internal tool used by the owner to manage the Algopia YouTube channel. It uses YouTube API Services. See ",
+            {
+              "text": "Google’s Privacy Policy",
+              "href": "https://policies.google.com/privacy"
+            },
+            " for how Google handles information."
+          ]
+        ]
+      },
+      {
+        "heading": "Information and purpose",
+        "paragraphs": [
+          [
+            "The operator authorizes the tool with Google OAuth. The tool uses channel, video and caption identifiers, publishing metadata, scheduled publishing times and processing status. It uses them to upload approved videos and captions, schedule and verify releases, and prevent duplicate writes. This publishing workflow does not retrieve viewer profiles, comments or viewer activity."
+          ]
+        ]
+      },
+      {
+        "heading": "Storage and sharing",
+        "paragraphs": [
+          [
+            "OAuth credentials are kept in the operator’s environment and excluded from public pages and review materials. Approved media and related metadata go to YouTube. The operator’s environment and archive may retain limited operational records used to check publishing status."
+          ]
+        ]
+      },
+      {
+        "heading": "Revocation and deletion",
+        "paragraphs": [
+          [
+            "The operator can revoke OAuth authorization in ",
+            {
+              "text": "Google Account third-party connections",
+              "href": "https://myaccount.google.com/permissions"
+            },
+            ". Deleting a local publishing record does not delete the corresponding video or captions on YouTube. Use YouTube Studio to manage or delete content held by YouTube."
+          ]
+        ]
+      },
+      {
+        "heading": "Contact",
+        "paragraphs": [
+          [
+            "For privacy questions or requests to delete data held by the publishing tool, contact ",
+            {
+              "text": "info@node-link.com",
+              "href": "mailto:info@node-link.com"
+            },
+            "."
+          ]
+        ]
+      }
+    ]
+  },
+  "/terms.html": {
+    "heading": "利用規約",
+    "date": "最終更新：2026年12月10日",
+    "sections": [
+      {
+        "heading": "利用範囲",
+        "paragraphs": [
+          [
+            "Algopia Publishing CLIは、Algopiaの運営者が自身のYouTubeチャンネルに動画を公開するための内部ツールです。一般の視聴者には提供していません。"
+          ]
+        ]
+      },
+      {
+        "heading": "操作の承認",
+        "paragraphs": [
+          [
+            "投稿先チャンネル、公開する動画と字幕、公開範囲・日時は運営者が確認します。投稿ツールは運営者の承認とGoogle OAuthで付与された権限の範囲で動作します。"
+          ]
+        ]
+      },
+      {
+        "heading": "YouTubeの利用条件",
+        "paragraphs": [
+          [
+            "投稿ツールはYouTube API Servicesを利用します。YouTubeの利用には",
+            {
+              "text": "YouTube 利用規約",
+              "href": "https://www.youtube.com/t/terms"
+            },
+            "が適用されます。投稿ツールのAPI利用には、",
+            {
+              "text": "YouTube API Services Terms of Service",
+              "href": "https://developers.google.com/youtube/terms/api-services-terms-of-service"
+            },
+            "と",
+            {
+              "text": "Developer Policies",
+              "href": "https://developers.google.com/youtube/terms/developer-policies"
+            },
+            "が適用されます。"
+          ]
+        ]
+      },
+      {
+        "heading": "データと問い合わせ",
+        "paragraphs": [
+          [
+            "投稿ツールが扱うデータやOAuthの取り消し方法は、",
+            {
+              "text": "プライバシーポリシー",
+              "href": "privacy.html"
+            },
+            "をご覧ください。お問い合わせは ",
+            {
+              "text": "info@node-link.com",
+              "href": "mailto:info@node-link.com"
+            },
+            " へ。"
+          ]
+        ]
+      }
+    ]
+  },
+  "/terms-en.html": {
+    "heading": "Terms of Use",
+    "date": "Last updated: December 10, 2026",
+    "sections": [
+      {
+        "heading": "Scope",
+        "paragraphs": [
+          [
+            "The Algopia Publishing CLI is an internal tool for publishing to the owner’s Algopia YouTube channel. It is not offered for public use."
+          ]
+        ]
+      },
+      {
+        "heading": "Authorization",
+        "paragraphs": [
+          [
+            "The owner reviews the destination channel, video and caption files, and publication settings before approving a write. The tool acts within the scope of the authorization granted through Google OAuth."
+          ]
+        ]
+      },
+      {
+        "heading": "YouTube terms",
+        "paragraphs": [
+          [
+            "The publishing tool uses YouTube API Services. The ",
+            {
+              "text": "YouTube Terms of Service",
+              "href": "https://www.youtube.com/t/terms"
+            },
+            " apply to use of YouTube. Use of the API is also subject to the ",
+            {
+              "text": "YouTube API Services Terms of Service",
+              "href": "https://developers.google.com/youtube/terms/api-services-terms-of-service"
+            },
+            " and ",
+            {
+              "text": "Developer Policies",
+              "href": "https://developers.google.com/youtube/terms/developer-policies"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "heading": "Data and contact",
+        "paragraphs": [
+          [
+            "See the ",
+            {
+              "text": "Privacy Policy",
+              "href": "privacy-en.html"
+            },
+            " for what information the tool handles and for revocation instructions. For inquiries, contact ",
+            {
+              "text": "info@node-link.com",
+              "href": "mailto:info@node-link.com"
+            },
+            "."
+          ]
+        ]
+      }
+    ]
+  }
+}

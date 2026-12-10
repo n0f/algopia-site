@@ -1,0 +1,38 @@
+{
+  "/": {
+    "lang": "ja",
+    "title": "Algopia | アルゴリズムを、目に見えるかたちに。",
+    "description": "宝石の動き、光、音で、アルゴリズムが一つひとつの判断から形をつくる過程を描きます。",
+    "alternate": "/en.html"
+  },
+  "/en.html": {
+    "lang": "en",
+    "title": "Algopia | Algorithms made visible.",
+    "description": "Movement, light and sound reveal how an algorithm turns one small decision after another into a pattern.",
+    "alternate": "/"
+  },
+  "/privacy.html": {
+    "lang": "ja",
+    "title": "プライバシーポリシー | Algopia",
+    "description": "プライバシーポリシー 最終更新：2026年12月10日",
+    "alternate": "/privacy-en.html"
+  },
+  "/privacy-en.html": {
+    "lang": "en",
+    "title": "Privacy Policy | Algopia",
+    "description": "Privacy Policy Last updated: December 10, 2026",
+    "alternate": "/privacy.html"
+  },
+  "/terms.html": {
+    "lang": "ja",
+    "title": "利用規約 | Algopia",
+    "description": "利用規約 最終更新：2026年12月10日",
+    "alternate": "/terms-en.html"
+  },
+  "/terms-en.html": {
+    "lang": "en",
+    "title": "Terms of Use | Algopia",
+    "description": "Terms of Use Last updated: December 10, 2026",
+    "alternate": "/terms.html"
+  }
+}

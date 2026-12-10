@@ -1,0 +1,11 @@
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "./style-mobile.css";
+
+@theme {
+  --color-algopia-night: #100a16;
+  --color-algopia-pearl: #f0e8fc;
+  --color-algopia-amethyst: #48215f;
+  --color-algopia-rose: #ff227d;
+}
