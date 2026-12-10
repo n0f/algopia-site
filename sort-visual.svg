@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 395" role="img" aria-labelledby="title desc">
+<title id="title">From scattered bars to a sorted sequence</title><desc id="desc">Six colored bars start disorderly on the left and appear ordered by height on the right.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#303148" stroke-width="1"/></pattern><linearGradient id="back" x1="0" x2="1"><stop stop-color="#181a30"/><stop offset="1" stop-color="#19172a"/></linearGradient></defs>
+<rect x="1" y="1" width="538" height="393" rx="22" fill="url(#back)" stroke="#3c3c56"/>
+<rect x="24" y="24" width="492" height="347" rx="8" fill="url(#grid)"/>
+<path d="M48 310H246M294 310H492" stroke="#6d668d" stroke-width="2"/>
+<path d="M263 207h14m-5-5 5 5-5 5" stroke="#c4b7ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#c4b7ff"><rect x="54" y="138" width="24" height="172" rx="3"/><rect x="86" y="254" width="24" height="56" rx="3"/><rect x="118" y="86" width="24" height="224" rx="3"/><rect x="182" y="112" width="24" height="198" rx="3"/></g>
+<g fill="#f0d584"><rect x="150" y="200" width="24" height="110" rx="3"/><rect x="214" y="160" width="24" height="150" rx="3"/></g>
+<g><rect x="300" y="254" width="24" height="56" rx="3" fill="#a59ae3"/><rect x="332" y="200" width="24" height="110" rx="3" fill="#f0d584"/><rect x="364" y="160" width="24" height="150" rx="3" fill="#f0d584"/><rect x="396" y="138" width="24" height="172" rx="3" fill="#b7a8f0"/><rect x="428" y="112" width="24" height="198" rx="3" fill="#c4b7ff"/><rect x="460" y="86" width="24" height="224" rx="3" fill="#d9ceff"/></g>
+<g fill="#d8d5ec" font-size="15" font-family="system-ui, sans-serif" letter-spacing="1.8"><text x="54" y="345">INPUT</text><text x="300" y="345">ORDERED</text></g>
+</svg>
